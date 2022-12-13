@@ -2,5 +2,5 @@
 - One-hour meetings weekly on Thursdays online via Discord
 
 ## Goals
-- testing
-- tesing
+- Implement Navigation
+- Create Basic Front End Pages for Connection
