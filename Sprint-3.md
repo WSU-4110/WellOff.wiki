@@ -1,1 +1,6 @@
-testing
+- Set up Firebase as our primary database
+- Connect Google Fit API
+- Redesigned Myplan Page
+- Combined Settings and Edit Preferences Pages
+- Implement functionality for users to view past goals
+- Implemented global variables
