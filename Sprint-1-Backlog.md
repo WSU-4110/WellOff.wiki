@@ -1,4 +1,6 @@
 ## Scrum Meetings
-- One Hour meet weekly online via Discord 
+- One-hour meetings weekly on Thursdays online via Discord
 
 ## Goals
+- testing
+- tesing
