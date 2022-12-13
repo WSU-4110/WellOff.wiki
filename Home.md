@@ -7,7 +7,8 @@ Well-Off Members:
 * Raja Moussa
 * Farid Baalbaki
 * Matthew Meyer
-* Technology Stack:
+
+Technology Stack:
 
 * React Native
 * Node.js
