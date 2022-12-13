@@ -2,13 +2,13 @@ WellOff is an android mobile application that sends out reminders to clients to 
 
 Well-Off Members:
 
-Reeham Katbey
-Rifat Rodoshi
-Raja Moussa
-Farid Baalbaki
-Matthew Meyer
-Technology Stack:
+* Reeham Katbey
+* Rifat Rodoshi
+* Raja Moussa
+* Farid Baalbaki
+* Matthew Meyer
+* Technology Stack:
 
-React Native
-Node.js
-Firebase
+* React Native
+* Node.js
+* Firebase
