@@ -1,1 +1,6 @@
-testing
+- Fix Navigation
+- Begin work on Backend (Establish connection between App and Google Fit API)
+- HomePage Circular Visual
+- Other Visual Additions to HomePage
+- Implementation of Edit Preferences and Edit Profile Pages
+- Design changes to settings page 
