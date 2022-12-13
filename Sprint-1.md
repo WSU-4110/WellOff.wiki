@@ -1,1 +1,7 @@
-Testing
+- Set up our general environment
+- Set up Homepage, NavBar, MyPlan, and Settings Page
+- Implement additional front-end features to each page that coordinate with following goals:
+  - Viewing Goals 
+  - Viewing extent to which goals have been met for particular day
+  - Edit Preferences/Goals
+  - Edit profile
